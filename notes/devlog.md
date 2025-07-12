@@ -8,3 +8,4 @@ Session 568: tested feature 23, result OK
 Session 502: tested feature 4, result OK
 Session 103: tested feature 10, result OK
 Session 913: tested feature 15, result OK
+Session 923: tested feature 8, result OK
