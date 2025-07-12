@@ -3,3 +3,4 @@
 - Update 12839: improved module 27
 - Update 31382: improved module 12
 - Update 28987: improved module 29
+- Update 29448: improved module 20
