@@ -39,3 +39,4 @@
 - [ ] Task 88: optimize function 19
 - [ ] Task 384: optimize function 48
 - [ ] Task 89: optimize function 4
+- [ ] Task 272: optimize function 2
