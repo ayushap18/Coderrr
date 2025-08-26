@@ -8,3 +8,4 @@
 - Update 8671: improved module 16
 - Update 20834: improved module 7
 - Update 13328: improved module 43
+- Update 13266: improved module 27
