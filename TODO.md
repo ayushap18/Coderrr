@@ -42,3 +42,4 @@
 - [ ] Task 272: optimize function 2
 - [ ] Task 48: optimize function 12
 - [ ] Task 595: optimize function 30
+- [ ] Task 805: optimize function 30
