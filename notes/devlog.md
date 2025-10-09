@@ -14,3 +14,4 @@ Session 627: tested feature 8, result OK
 Session 303: tested feature 5, result OK
 Session 562: tested feature 6, result OK
 Session 254: tested feature 12, result OK
+Session 900: tested feature 1, result OK
