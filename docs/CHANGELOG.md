@@ -11,3 +11,4 @@
 - Update 13266: improved module 27
 - Update 4245: improved module 6
 - Update 17087: improved module 19
+- Update 13091: improved module 31
