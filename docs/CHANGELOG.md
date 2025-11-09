@@ -15,3 +15,4 @@
 - Update 9160: improved module 32
 - Update 31522: improved module 1
 - Update 14687: improved module 8
+- Update 9698: improved module 12
