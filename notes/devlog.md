@@ -18,3 +18,4 @@ Session 900: tested feature 1, result OK
 Session 124: tested feature 25, result OK
 Session 564: tested feature 15, result OK
 Session 574: tested feature 13, result OK
+Session 356: tested feature 7, result OK
