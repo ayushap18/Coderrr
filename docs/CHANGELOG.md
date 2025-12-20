@@ -19,3 +19,4 @@
 - Update 31110: improved module 35
 - Update 20731: improved module 8
 - Update 9350: improved module 15
+- Update 12491: improved module 12
