@@ -22,3 +22,4 @@
 - Update 12491: improved module 12
 - Update 24301: improved module 12
 - Update 18754: improved module 3
+- Update 11373: improved module 37
