@@ -22,3 +22,4 @@ Session 356: tested feature 7, result OK
 Session 416: tested feature 21, result OK
 Session 696: tested feature 20, result OK
 Session 444: tested feature 14, result OK
+Session 382: tested feature 3, result OK
