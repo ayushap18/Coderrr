@@ -55,3 +55,4 @@
 - [ ] Task 699: optimize function 0
 - [ ] Task 421: optimize function 38
 - [ ] Task 556: optimize function 45
+- [ ] Task 173: optimize function 25
